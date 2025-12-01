@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.virtualenv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# DeepFace models and cache
+.deepface/
+*.pb
+*.h5
+*.hdf5
+
+# Test images and data
+test_images/
+temp/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+!emojis/*.png
+!emojis/*.jpg
+!emojis/*.webp
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
